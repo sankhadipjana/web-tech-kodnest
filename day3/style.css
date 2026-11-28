@@ -1,0 +1,18 @@
+h1 {
+  text-align: center;
+}
+
+label {
+  color: green;
+}
+#dropdown{
+    color:red
+}
+.op{
+    color:blue
+}
+#HTML{
+    color: aqua;
+}
+
+/* inline -> internal or external */

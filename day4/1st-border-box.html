@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <style>
+        /* Normal Box Model: Defaults to content-box. Padding and border increase the total width/height (220px x 220px). */
+        .nb {
+            width: 200px;
+            height: 200px;
+            background-color: salmon;
+            padding: 5px;
+            border: 5px solid black;
+            margin: 10px;
+            position: relative;
+            left:100px;
+            bottom: 0px;
+        }
+
+        /* Border Box Model: Padding and border are included inside the 200px x 200px dimensions. */
+        .bb {
+            width: 200px;
+            height: 200px;
+            background-color: aqua;
+            box-sizing: border-box;
+            padding: 5px;
+            border: 5px solid black;
+            margin: 10px;
+        }
+
+        /* Content Box Model: Explicitly sets the default behavior where padding and border expand the box outside 200px x 200px. */
+        .cb {
+            width: 200px;
+            height: 200px;
+            background-color: lawngreen;
+            box-sizing: content-box;
+            padding: 5px;
+            border: 5px solid black;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Normal Box (default box-sizing) -->
+    <div class="nb">
+        <p>Normal Box Model</p>
+    </div>
+
+    <!-- Border Box (total size stays 200px x 200px) -->
+    <div class="bb">
+        <p>Border Box Model</p>
+    </div>
+
+    <!-- Content Box (total size expands to 220px x 220px) -->
+    <div class="cb">
+        <p>Content Box Model</p>
+    </div>
+</body>
+
+</html>

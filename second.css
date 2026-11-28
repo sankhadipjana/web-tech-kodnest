@@ -1,0 +1,26 @@
+* {
+    margin: 0px;
+}
+
+div {
+    background-color: aqua;
+    /* border-width: 5px; */
+    border-style: solid;
+    /* border-color: #000000; */
+    border: 3px double blue;
+    padding: 10px;
+    margin: 0px;
+    margin-top: 10px;
+    width: 200px;
+    height: 200px;
+    margin: 40% 0px 0px 40%;
+    outline: 5px solid red;
+    overflow: scroll;
+}
+
+/*
+4 top right bottom left
+3 top right&left bottom
+2 top&bottom right&left
+1 4 sides
+*/
